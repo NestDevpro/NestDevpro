@@ -1,13 +1,15 @@
 # <img src="assets/avatar-nd.png" width="56" height="56"> 👋 Hola, soy Nestor Negrín
 
-**Software Developer** · Madrid, España
+**AI Engineer & Full-Stack Developer** · Madrid, España
 
-Llevo más de 2 años construyendo productos web de principio a fin: desde la
-interfaz hasta la base de datos. Ahora mismo dedico la mayor parte de mi
-tiempo a **NestDev**, mi agencia de desarrollo web para negocios locales, y a mis estudios, actualmente estudiando AI Engineering.
+Graduado en **Ingeniería de IA**, con base sólida en desarrollo full-stack.
+Construyo productos web de principio a fin e integro IA (agentes, LLMs y
+automatización) en startups y pymes.
 
-Me interesa especialmente la automatización de procesos y la integración
-de IA en herramientas de trabajo del día a día.
+Llevo más de 2 años construyendo productos web completos, desde la interfaz
+hasta la base de datos. Hoy dedico la mayor parte de mi tiempo a **NestDev**,
+donde combino desarrollo web y automatización con IA para que los negocios
+trabajen menos a mano.
 
 # 🚀 NestDev
 
@@ -39,6 +41,7 @@ tareas y prioriza el trabajo del equipo en lenguaje natural.
 **Frontend:** HTML5 · CSS3 · JavaScript
 **Backend:** Node.js · Express · REST APIs
 **Base de datos:** Supabase · SQL · Firebase
+**IA:** Python · APIs de LLMs (Claude / OpenAI) · Agentes IA · RAG
 **Automatizaciones:** WhatsApp API · Resend · Webhooks
 **Despliegue:** Netlify · Dominios · SSL
 
