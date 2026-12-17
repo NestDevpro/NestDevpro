@@ -49,5 +49,5 @@ tareas y prioriza el trabajo del equipo en lenguaje natural.
 
 [![Web](https://img.shields.io/badge/nestdev.pro-e8c547?style=for-the-badge&logo=googlechrome&logoColor=0a0a0a)](https://nestdev.pro)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nestor-negr%C3%ADn-pinto-1185a0389/)
-[![Instagram](https://www.instagram.com/nestdevv)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nestdevv)
 [![Email](https://img.shields.io/badge/Email-e8c547?style=for-the-badge&logo=gmail&logoColor=0a0a0a)](mailto:nestor@nestdev.pro)
