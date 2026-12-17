@@ -41,7 +41,7 @@ tareas y prioriza el trabajo del equipo en lenguaje natural.
 **Frontend:** HTML5 · CSS3 · JavaScript
 **Backend:** Node.js · Express · REST APIs
 **Base de datos:** Supabase · SQL · Firebase
-**IA:** Python · APIs de LLMs (Claude / OpenAI) · Agentes IA · RAG
+**IA:** Python · APIs de LLMs (Claude / OpenAI) · Agentes IA · RAG · Supabase pgvector · MCP
 **Automatizaciones:** WhatsApp API · Resend · Webhooks
 **Despliegue:** Netlify · Dominios · SSL
 
