@@ -11,6 +11,31 @@ hasta la base de datos. Hoy dedico la mayor parte de mi tiempo a **NestDev**,
 donde combino desarrollo web y automatización con IA para que los negocios
 trabajen menos a mano.
 
+# 🤖 Proyecto destacado: NEXO
+
+**Un asistente de IA propio que no solo responde: también hace el trabajo.**
+Le escribes o le hablas en español y gestiona tareas, proyectos, correo y
+calendario. Lo he desarrollado en NestDev y ya está en producción.
+
+![NEXO ordena las tareas del día y pide confirmación antes de crear una reunión con un invitado](assets/demo-nexo.png)
+
+<sub>Interfaz real de la app, con una conversación y datos de ejemplo.</sub>
+
+**Qué hace**
+
+- **Organiza el trabajo:** crea tareas, las prioriza y consulta el estado de los proyectos.
+- **Se conecta a Google:** trabaja con Gmail y Google Calendar desde la misma conversación.
+- **Pide permiso:** antes de enviar un correo, invitar a alguien o borrar algo en Google, pregunta. Lo garantiza el código, no solo las instrucciones al modelo.
+- **Atiende la web:** en [nestdev.pro](https://nestdev.pro) responde dudas y recoge solicitudes de cita, que llegan al calendario.
+
+**Dónde funciona:** en el panel de gestión ND | FOCUS, como app instalable en móvil y ordenador, y en el chat de la web. El panel y la app son de acceso privado.
+
+**Cómo está hecho:** TypeScript y Deno en Supabase Edge Functions, PostgreSQL con permisos por usuario, modelos Gemini con uno de respaldo, y solo las herramientas externas que necesita cada mensaje para gastar menos tokens. El chat público no tiene acceso a los datos internos.
+
+**En desarrollo:** un núcleo reutilizable para llevar NEXO a otros negocios, cada uno con sus propios datos y herramientas.
+
+💬 **¿Quieres algo así en tu negocio?** [Habla con NEXO en nestdev.pro](https://nestdev.pro) o [escríbeme](mailto:nestor@nestdev.pro).
+
 # 🚀 NestDev
 
 Fundé **NestDev** en 2025: una pequeña agencia digital que construye
@@ -38,10 +63,10 @@ tareas y prioriza el trabajo del equipo en lenguaje natural.
 
 ## 🛠️ Stack
 
-**Frontend:** HTML5 · CSS3 · JavaScript
-**Backend:** Node.js · Express · REST APIs
+**Frontend:** HTML5 · CSS3 · JavaScript · PWA
+**Backend:** Node.js · Express · TypeScript · Deno · REST APIs
 **Base de datos:** Supabase · SQL · Firebase
-**IA:** Python · APIs de LLMs (Claude / OpenAI) · Agentes IA · RAG · Supabase pgvector · MCP
+**IA:** Python · APIs de LLMs (Gemini / Claude / OpenAI) · Agentes IA · RAG · Supabase pgvector · MCP
 **Automatizaciones:** WhatsApp API · Resend · Webhooks
 **Despliegue:** Netlify · Dominios · SSL
 
